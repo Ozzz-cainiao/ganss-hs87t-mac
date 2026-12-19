@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleExecutable</key><string>HS87TReader</string>
+  <key>CFBundleIdentifier</key><string>local.ganss.hs87t.reader</string>
+  <key>CFBundleName</key><string>HS87T Reader</string>
+  <key>CFBundleVersion</key><string>3</string>
+  <key>CFBundleShortVersionString</key><string>0.1.2</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>LSMinimumSystemVersion</key><string>12.0</string>
+  <key>NSInputMonitoringUsageDescription</key>
+  <string>只为访问 HS87T 的 USB 配置接口。只读板载设置，不监听按键。</string>
+</dict>
+</plist>

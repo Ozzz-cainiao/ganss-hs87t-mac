@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="viewport" content="width=device-width, initial-scale=1"><title>HS87T Studio</title>
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header>
+ <div class="brand"><svg viewBox="0 0 42 36" width="38" height="34" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><rect x="2" y="5" width="38" height="26" rx="6"/><path d="M9 12h1m6 0h1m6 0h1m6 0h2M9 18h1m6 0h1m6 0h1m6 0h2M14 24h14"/></svg><div><b>HS87T <span>Studio</span></b><small>HELLO GANSS　/　V1.22 · AA</small></div></div>
+ <nav id="nav"></nav>
+ <div class="tools"><button id="theme" title="浅色或深色外观">◐</button><button id="read" class="outline">读取键盘</button></div>
+</header>
+<div id="connect"></div>
+<main id="main"></main>
+<footer><div><i id="dot"></i><span id="status" role="status">正在启动…</span></div><div class="tools"><button id="undo">撤销</button><button id="compare">查看差异</button><button id="write" class="primary">写入键盘</button></div></footer>
+<div id="cover" hidden><div class="card"><span class="spinner"></span><h2 id="busy"></h2><p>请保持 USB 连接并暂停打字</p></div></div>
+<dialog id="modal"><div id="modalBody"></div><div class="actions"><button id="closeDialog">关闭</button></div></dialog>
+<script src="keys.js"></script><script src="model.js"></script><script src="app.js"></script>
+</body></html>

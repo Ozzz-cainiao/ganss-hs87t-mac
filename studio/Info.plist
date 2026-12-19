@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleExecutable</key><string>HS87TStudio</string>
+  <key>CFBundleIdentifier</key><string>local.ganss.hs87t.studio</string>
+  <key>CFBundleName</key><string>HS87T Studio</string>
+  <key>CFBundleVersion</key><string>3</string>
+  <key>CFBundleShortVersionString</key><string>0.1.2</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>LSMinimumSystemVersion</key><string>13.0</string>
+  <key>NSInputMonitoringUsageDescription</key>
+  <string>只为访问 HS87T 的 USB 配置接口。读取、备份和写入配置。宏录制及测试只使用窗口内的事件。</string>
+</dict>
+</plist>

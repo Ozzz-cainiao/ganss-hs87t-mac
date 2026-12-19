@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<title>HS87T Studio · 网页版</title>
+<link rel="stylesheet" href="../studio/ui/style.css">
+<link rel="stylesheet" href="web.css">
+</head>
+<body class="welcome">
+<section id="start" aria-label="连接 HS87T">
+  <div id="keyart" aria-hidden="true"></div>
+  <div class="welcomeBox">
+    <div class="model">HELLO GANSS　/　AA · V1.22</div>
+    <h1>连接你的 HS87T</h1>
+    <p id="tip">用数据线连接键盘，拨到中间有线档并切换至 Mac 模式。</p>
+    <div class="landingActions">
+      <button id="pair" class="primary">连接设备 <span>↗</span></button>
+      <button id="skip">离线编辑</button>
+    </div>
+    <div class="guide">
+      <div class="micro">连接示意</div>
+      <div class="choice"><svg viewBox="0 0 24 24" aria-hidden="true" width="21" height="21" stroke="currentColor" stroke-width="1.6" fill="none"><rect x="1" y="5" width="22" height="14" rx="3"/><path d="M5 9h2m2 0h2m2 0h2m2 0h2M5 12h2m2 0h2m2 0h2m2 0h2M8 15h8"/></svg> HS 87T RGB <span>✓</span></div>
+      <div class="steps"><span><i>1</i> 选中键盘</span><span><i>2</i> 点击「连接」</span></div>
+    </div>
+    <button data-a="import" class="plain">导入 JSON</button>
+    <button data-a="backup" class="plain">打开备份</button>
+    <button data-a="help" class="plain">找不到设备？</button>
+  </div>
+  <div class="footnote">WebHID　·　仅在本机处理　·　不上传配置</div>
+</section>
+<header>
+ <div class="brand">
+  <svg viewBox="0 0 46 46" width="40" height="40" fill="none" aria-hidden="true">
+   <rect width="46" height="46" rx="13" fill="#087b63"/>
+   <g stroke="white" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="8" y="13" width="30" height="20" rx="4"/>
+    <path d="M13 18h1m5 0h1m5 0h1m5 0h1M13 23h1m5 0h1m5 0h1m5 0h1M17 28h12"/>
+   </g>
+  </svg>
+  <div><b>HS87T <span>Studio</span></b><small>WEB EDITION</small></div>
+ </div>
+ <nav id="nav" aria-label="功能"></nav>
+ <div class="tools">
+  <button id="theme" title="切换外观" aria-label="切换深浅色">◐</button>
+  <button id="read" class="primary">连接键盘</button>
+ </div>
+</header>
+<div id="connect"></div>
+<main id="main"></main>
+<footer>
+ <div><i id="dot"></i><span id="status" role="status" aria-live="polite"></span></div>
+ <div class="tools"><button id="undo">撤销</button><button id="compare">查看差异</button><button id="write" class="primary">导出草稿</button></div>
+</footer>
+<div id="cover" hidden><div class="card"><span class="spinner"></span><h2 id="busy"></h2><p>请保持连接，暂时不要打字或切换窗口。</p></div></div>
+<dialog id="modal"><div id="modalBody"></div><div class="actions"><button id="closeDialog">关闭</button></div></dialog>
+<script src="../studio/ui/keys.js"></script>
+<script src="../studio/ui/model.js"></script>
+<script src="hid.js"></script>
+<script src="browser.js"></script>
+<script src="../studio/ui/app.js"></script>
+</body>
+</html>
